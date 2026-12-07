@@ -1,0 +1,14 @@
+PERBAIKAN TUYUL
+
+Ganti file app.js dan sw.js pada repositori GitHub TUYUL dengan dua file dari folder/ZIP ini.
+Jangan hapus file index.html, manifest.webmanifest, atau ikon yang sudah ada.
+Commit perubahan ke branch main dan tunggu GitHub Pages selesai memperbarui.
+
+Perbaikan:
+1. Memperbaiki kesalahan sintaks JavaScript pada pesan tombol PAKAI DATA LAMA.
+2. Input sekarang menerima angka dipisahkan baris baru, spasi, koma, atau titik koma.
+3. Pesan validasi menunjukkan jumlah angka yang terbaca dan angka mana yang formatnya salah.
+4. Cache service worker dinaikkan ke tuyul-pwa-v3 agar file baru terpasang.
+
+Setelah deploy: tutup aplikasi TUYUL sepenuhnya, buka ulang melalui Chrome, lalu coba analisis. Jika masih memakai versi lama, buka situs di Chrome lalu muat ulang.
+Riwayat lokal menggunakan kunci penyimpanan yang sama agar riwayat lama tetap dipertahankan.
